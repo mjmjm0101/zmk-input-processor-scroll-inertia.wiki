@@ -1,21 +1,9 @@
 PMW3610 125Hz (8 ms interval)
 
 ```
-  gain     = <300>;
-  blend    = <700>;
-  start    = <45>;
-  move     = <90>;
-  release  = <24>;
-  fast     = <0>;
-  decay-fast = <990>;
-  decay-slow = <990>;
-  decay-tail = <990>;
-  stop     = <7>;
-  scale    = <4>;
-  scale-div = <675>;
-  limit    = <600>;
-  span     = <6000>;
-  tick     = <8>;
-  friction = <35>;
+start      = <45>;                             /* default 40 */                                                             
+move       = <90>;                            /* default 80 */
+scale      = <4>;                              /* default 1000 */                                                           
+scale-div  = <675>;                            /* default 1000 */ 
 ```
 
