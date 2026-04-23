@@ -1,4 +1,4 @@
-125 Hz Sensors (8 ms interval)
+PMW3610 125Hz (8 ms interval)
 
 ```
   gain     = <300>;
