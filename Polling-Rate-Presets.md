@@ -4,7 +4,7 @@ PMW3610 125Hz (8 ms interval)
   gain     = <300>;
   blend    = <700>;
   start    = <45>;
-  move     = <100>;
+  move     = <90>;
   release  = <24>;
   fast     = <0>;
   decay-fast = <990>;
