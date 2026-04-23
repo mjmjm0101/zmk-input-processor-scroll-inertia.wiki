@@ -19,7 +19,6 @@ If this value changes, adjusting `stop` as well can improve the feel of how scro
 ```
 start      = <45>;                             /* default 40 */
 move       = <100>;                            /* default 80 */
-stop       = <4>;                              /* default 7 */
 friction   = <18>;                             /* default 35 */
 scale      = <4>;                              /* default 1000 */
 scale-div  = <675>;                            /* default 1000 */
