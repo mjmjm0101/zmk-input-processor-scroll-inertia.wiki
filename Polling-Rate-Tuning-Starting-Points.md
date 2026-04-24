@@ -11,6 +11,7 @@ scale-div  = <675>;                            /* default 1000 */
 ```
 
 
+<!--
 ## PMW3610 250Hz (25mm ball)
 
 `scale` and `scale-div` are based on the `zip_scroll_scaler 4 675` configuration.  
@@ -25,3 +26,4 @@ friction   = <18>;                             /* default 35 */
 scale      = <4>;                              /* default 1000 */
 scale-div  = <675>;                            /* default 1000 */
 ```
+-->
